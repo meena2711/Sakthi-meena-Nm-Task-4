@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library Book Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📚 Library Book Management</h1>
+
+  <!-- Add Book -->
+  <section>
+    <h2>Add Book</h2>
+    <input id="title" placeholder="Title">
+    <input id="author" placeholder="Author">
+    <input id="category" placeholder="Category">
+    <input id="year" type="number" placeholder="Published Year">
+    <input id="copies" type="number" placeholder="Available Copies">
+    <button onclick="addBook()">Add Book</button>
+  </section>
+
+  <!-- Filters -->
+  <section>
+    <h2>Filters</h2>
+    <button onclick="getAllBooks()">All Books</button>
+    <input id="catFilter" placeholder="Category">
+    <button onclick="getByCategory()">By Category</button>
+    <button onclick="getAfter2015()">After 2015</button>
+  </section>
+
+  <!-- Display -->
+  <section>
+    <h2>Books</h2>
+    <div id="books"></div>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
